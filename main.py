@@ -13,6 +13,12 @@ assert "\n" not in TEXT
 WIFI_GATE = 280
 assert len(TEXT) < WIFI_GATE
 
+# Second revision, same morning: the campfire comparison carries
+# the sentence, so everything before it stays brisk and practical.
+# Restarting yourself is the middle step nobody admits to and
+# everybody performs, standing in the hallway holding a phone up.
+assert TEXT.count(".") == 1
+
 
 def main():
     os.makedirs("/output", exist_ok=True)
