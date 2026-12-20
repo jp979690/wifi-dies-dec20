@@ -7,6 +7,12 @@ TEXT = "When the Wi-Fi dies, I restart the router, then myself, then hold a fami
 assert len(TEXT) + 1 <= 280
 assert "\n" not in TEXT
 
+# Revision note, 20 December: the backup plan escalates from the
+# router to the self to a family meeting around one bar of signal,
+# treated like a campfire because, emotionally, it is one now.
+WIFI_GATE = 280
+assert len(TEXT) < WIFI_GATE
+
 
 def main():
     os.makedirs("/output", exist_ok=True)
